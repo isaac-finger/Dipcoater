@@ -1,0 +1,11 @@
+name: Multi-Layer Deposition
+description: 5-cycle protocol for building up thin-film layers
+cycles: 5
+steps:
+  - type: dip
+    speed_mm_s: 10.0
+    depth_mm: 80.0
+  - type: hold
+    duration_s: 60.0
+  - type: withdraw
+    speed_mm_s: 2.0

@@ -1,0 +1,25 @@
+# Core
+anthropic>=0.40.0
+pydantic>=2.0
+pyyaml>=6.0
+toml>=0.10
+
+# Hardware interface
+pyserial>=3.5
+
+# Data & ML
+numpy>=1.26
+pandas>=2.0
+scikit-learn>=1.4
+matplotlib>=3.8
+
+# Async / scheduling
+asyncio-mqtt>=0.16
+
+# Dev / testing
+pytest>=8.0
+pytest-asyncio>=0.23
+pytest-cov>=5.0
+ruff>=0.4
+black>=24.0
+mypy>=1.9

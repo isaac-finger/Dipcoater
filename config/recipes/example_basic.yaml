@@ -1,0 +1,11 @@
+name: Basic Single Dip
+description: Simple one-cycle dip for initial substrate wetting tests
+cycles: 1
+steps:
+  - type: dip
+    speed_mm_s: 10.0
+    depth_mm: 50.0
+  - type: hold
+    duration_s: 30.0
+  - type: withdraw
+    speed_mm_s: 3.0

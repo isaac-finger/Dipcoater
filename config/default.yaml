@@ -1,0 +1,26 @@
+serial:
+  port: /dev/ttyUSB0
+  baud_rate: 115200
+  timeout_s: 2.0
+
+motor:
+  max_speed_mm_s: 100.0
+  default_withdrawal_speed_mm_s: 5.0
+  default_dip_speed_mm_s: 10.0
+  max_depth_mm: 200.0
+
+logging:
+  level: INFO
+  file: logs/dipcoater.log
+  max_bytes: 10485760
+  backup_count: 5
+
+ai_workflow:
+  model: claude-sonnet-4-6
+  max_tokens: 4096
+  temperature: 0.2
+  history_dir: logs/ai_history
+
+recipe:
+  default_hold_time_s: 10.0
+  max_cycles: 100
